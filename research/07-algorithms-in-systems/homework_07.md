@@ -58,7 +58,7 @@ def blob_hash(data: bytes) -> str:
     return hashlib.sha1(header + data).hexdigest()
 ```
 
-![Два одинаковых хеша](screens/01-git-hash.png)
+![Два одинаковых хеша](screens/01-hash-object.png)
 
 #### 3.2. Почему это хеш-таблица
 **В двух папках лежат два файла с одинаковым содержимым. Сколько blob-объектов для них создаст Git, и на какую структуру из модуля 19 это похоже:**  
